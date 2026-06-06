@@ -2,6 +2,31 @@
 <a href="https://mini-swe-agent.com/latest/"><img src="https://github.com/SWE-agent/mini-swe-agent/raw/main/docs/assets/mini-swe-agent-banner.svg" alt="mini-swe-agent banner" style="height: 7em"/></a>
 </div>
 
+<br/>
+
+<div align="center">
+<h1>🧩 mini-swe-agent Studio</h1>
+<h3>可视化 AI Agent 搭建工具 — 拖拽积木 · 连线组合 · 一键运行</h3>
+
+[![Studio](https://img.shields.io/badge/🧩-Studio-orange)](./studio/README.md)
+[![Status](https://img.shields.io/badge/status-active-brightgreen)]()
+[![React](https://img.shields.io/badge/React-18-61dafb)]()
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688)]()
+
+> 像 Node-RED / ComfyUI 一样搭建 AI 编程 Agent，无需写代码
+
+<p>
+<a href="./studio/README.md"><b>📖 文档</b></a> ·
+<a href="./studio/"><b>📂 源代码</b></a> ·
+<a href="./studio/docker-compose.yml"><b>🐳 Docker</b></a>
+</p>
+
+<img src="https://img.shields.io/badge/contained%20in%20-zero%20modifications%20to%20mini--swe--agent-blue" alt="零修改">
+</div>
+
+<br/>
+<br/>
+
 # The minimal AI software engineering agent
 
 📣 [Run mini-swe-agent on our new & extremely challenging benchmark, ProgramBench](https://mini-swe-agent.com/latest/usage/programbench/)<br/>
