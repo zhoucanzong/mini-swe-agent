@@ -1,0 +1,18 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install mini-swe-agent from local source
+COPY ../pyproject.toml /app/pyproject.toml
+COPY ../src /app/src
+RUN pip install --no-cache-dir -e /app
+
+# Install studio backend dependencies
+COPY backend/pyproject.toml /app/studio/backend/pyproject.toml
+RUN pip install --no-cache-dir -e /app/studio/backend
+
+COPY backend /app/studio/backend
+
+EXPOSE 8000
+
+CMD ["uvicorn", "studio.backend.app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

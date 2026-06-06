@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../src:/app/src:ro
+      - studio_data:/app/data
+    environment:
+      - STUDIO_DATA_DIR=/app/data
+      - MSWEA_SILENT_STARTUP=1
+    env_file:
+      - ../.env  # Optional: for API keys
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  studio_data:

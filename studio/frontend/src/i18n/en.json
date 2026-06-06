@@ -1,0 +1,59 @@
+{
+  "app": {
+    "title": "mini-swe-agent Studio",
+    "subtitle": "Visual AI Agent Builder"
+  },
+  "toolbar": {
+    "new": "New",
+    "save": "Save",
+    "load": "Load",
+    "compile": "Compile",
+    "run": "Run",
+    "stop": "Stop",
+    "export": "Export",
+    "undo": "Undo",
+    "redo": "Redo",
+    "zoom_in": "Zoom In",
+    "zoom_out": "Zoom Out",
+    "fit_view": "Fit View"
+  },
+  "palette": {
+    "title": "Block Palette",
+    "search": "Search blocks...",
+    "category_model": "Model",
+    "category_environment": "Environment",
+    "category_agent": "Agent",
+    "category_template": "Template",
+    "category_flow": "Flow Control",
+    "category_tool": "Tool"
+  },
+  "properties": {
+    "title": "Properties",
+    "no_selection": "Select a node to edit properties"
+  },
+  "execution": {
+    "title": "Execution Log",
+    "no_logs": "Click 'Run' to start execution",
+    "compile_start": "Compiling...",
+    "compile_complete": "Compilation complete",
+    "execution_start": "Execution started...",
+    "execution_complete": "Execution complete",
+    "execution_error": "Execution error",
+    "step": "Step",
+    "query": "Querying model",
+    "action": "Executing action",
+    "submitted": "Task submitted",
+    "limits_exceeded": "Limits exceeded"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "duplicate": "Duplicate",
+    "error": "Error",
+    "loading": "Loading...",
+    "no_data": "No data",
+    "save_success": "Saved successfully",
+    "compile_error": "Compilation error"
+  }
+}

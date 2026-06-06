@@ -1,0 +1,59 @@
+{
+  "app": {
+    "title": "mini-swe-agent Studio",
+    "subtitle": "可视化 AI Agent 搭建工具"
+  },
+  "toolbar": {
+    "new": "新建",
+    "save": "保存",
+    "load": "加载",
+    "compile": "编译",
+    "run": "运行",
+    "stop": "停止",
+    "export": "导出",
+    "undo": "撤销",
+    "redo": "重做",
+    "zoom_in": "放大",
+    "zoom_out": "缩小",
+    "fit_view": "适应画布"
+  },
+  "palette": {
+    "title": "积木面板",
+    "search": "搜索积木...",
+    "category_model": "模型",
+    "category_environment": "环境",
+    "category_agent": "Agent",
+    "category_template": "模板",
+    "category_flow": "流程控制",
+    "category_tool": "工具"
+  },
+  "properties": {
+    "title": "属性",
+    "no_selection": "选择一个节点以编辑属性"
+  },
+  "execution": {
+    "title": "执行日志",
+    "no_logs": "点击「运行」开始执行",
+    "compile_start": "开始编译...",
+    "compile_complete": "编译完成",
+    "execution_start": "开始执行...",
+    "execution_complete": "执行完成",
+    "execution_error": "执行出错",
+    "step": "步骤",
+    "query": "查询模型",
+    "action": "执行动作",
+    "submitted": "任务已提交",
+    "limits_exceeded": "已达上限"
+  },
+  "common": {
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "duplicate": "复制",
+    "error": "错误",
+    "loading": "加载中...",
+    "no_data": "暂无数据",
+    "save_success": "保存成功",
+    "compile_error": "编译错误"
+  }
+}
